@@ -8,12 +8,12 @@
   "description": "Быстрая доставка шашлыка и люля!",
   "icons": [
     {
-      "src": "http://185.207.65.246/icon-192.png",
+      "src": "https://185.207.65.246/icon-192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "http://185.207.65.246/icon-512.png",
+      "src": "https://185.207.65.246/icon-512.png",
       "sizes": "512x512",
       "type": "image/png"
     }
